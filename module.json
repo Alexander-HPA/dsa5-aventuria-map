@@ -5,13 +5,13 @@
     "authors": [
       { "name": "Himmelweiss" }
     ],
-    "url": "https://github.com/himmelweiss/dsa5-aventuria-map",
+    "url": "https://github.com/Alexander-HPA/dsa5-aventuria-map",
     "flags": {},
     "version": "1.0.8",
 	"compatibility": {
 		"minimum": "12",
-		"verified": "13",
-		"maximum": "13"
+		"verified": "14",
+		"maximum": "14"
 	},
 	"media": [{
 		"type": "setup",
@@ -68,8 +68,8 @@
         }]
     },
     "socket": false,
-    "manifest": "https://github.com/himmelweiss/dsa5-aventuria-map/releases/latest/download/module.json",
-    "download": "https://github.com/himmelweiss/dsa5-aventuria-map/releases/download/1.0.8/module.zip",
+    "manifest": "https://github.com/Alexander-HPA/dsa5-aventuria-map/releases/latest/download/module.json",
+    "download": "https://github.com/Alexander-HPA/dsa5-aventuria-map/releases/download/1.0.8/module.zip",
     "protected": false,
     "coreTranslation": false,
     "library": false
