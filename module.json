@@ -68,7 +68,7 @@
         }]
     },
     "socket": false,
-    "manifest": "https://github.com/Alexander-HPA/dsa5-aventuria-map/releases/latest/download/module.json",
+    "manifest": "https://github.com/Alexander-HPA/dsa5-aventuria-map/releases/download/1.0.9/module.json",
     "download": "https://github.com/Alexander-HPA/dsa5-aventuria-map/releases/download/1.0.9/module.zip",
     "protected": false,
     "coreTranslation": false,
